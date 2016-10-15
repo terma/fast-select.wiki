@@ -4,7 +4,7 @@ To publish information by JMX about instance of FastSelect you can use embedded 
 * used mem
 * columns (type, name, mem)
 
-### Register FastSelect instance in JMX
+### To register FastSelect instance by JMX
 ```java
 FastSelect<Object> fastSelect = ...;
 FastSelectMXBean fastSelectMXBean = new FastSelectMXBeanImpl(fastSelect);
